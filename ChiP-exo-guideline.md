@@ -12,6 +12,12 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 
 ## 1.2. Required packages
 ### 1.2.1. Linux packages
+* Prerequisites
+
+`sudo apt-get update`
+
+`sudo apt-get -y upgrade`
+
 * samtools
 `sudo apt-get install samtools`
 
