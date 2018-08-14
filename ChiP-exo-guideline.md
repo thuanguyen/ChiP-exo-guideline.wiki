@@ -28,7 +28,9 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 
 ### 1.2.2. Python and python packages
 * Python:
+
 Prerequisites (follow this [guideline](https://tecadmin.net/install-python-2-7-on-ubuntu-and-linuxmint/)):
+
 `sudo apt-get update`
 
 `sudo apt-get install build-essential checkinstall`
