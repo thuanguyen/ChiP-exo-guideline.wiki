@@ -85,7 +85,7 @@ Install python:
 `sudo pip install pandas`
 
 * setuptools
-`sudo pip install setuptools==rc11`
+`sudo pip install setuptools==0.6rc11`
 
 * cython
 `sudo pip install cython==0.12`
