@@ -101,3 +101,6 @@ Run `sudo python setup.py install`
 
 * pysam:
 `sudo pip install pysam==0.14.1`
+
+* scipy:
+`sudo pip install scipy`
