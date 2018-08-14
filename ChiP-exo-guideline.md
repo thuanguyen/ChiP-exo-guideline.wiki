@@ -24,8 +24,7 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 * zlibig
 `sudo apt-get install zlibig-dev`
 
-* wigtobigwig (should specify the path to store files):
-`rsync -aP rsync://hgdownload.soe.ucsc.edu/genome/admin/exe/linux.x86_64/home/thuanguyen/Labnotes/20180814_E. coli W yieP/20180814_ChiP-exo/`
+* wigtobigwig: down load from [here](http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/).
 
 ### 1.2.2. Python and python packages
 * Python:
