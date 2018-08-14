@@ -18,6 +18,12 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 * bowtie
 `sudo apt-get install bowtie`
 
+* libgsl
+`sudo apt-get install libgsl-dev`
+
+* zlibig
+`sudo apt-get install zlibig-dev`
+
 ### 1.2.2. Python and python packages
 * Python:
 
