@@ -29,7 +29,7 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 ### 1.2.2. Python and python packages
 * Python:
 
-`sudo apt-get intall python-pip python-dev build-essential`
+`sudo apt-get install python-pip`
 
 `sudo pip install --upgrade pip`
 
