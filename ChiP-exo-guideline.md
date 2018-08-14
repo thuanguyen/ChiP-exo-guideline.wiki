@@ -28,7 +28,7 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 `sudo apt-get install libgsl-dev`
 
 * zlibig
-`sudo apt-get install zlibig-dev`
+`sudo apt-get install zlib1g-dev`
 
 * wigtobigwig: down load from [here](http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/).
 
