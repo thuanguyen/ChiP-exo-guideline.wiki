@@ -46,5 +46,6 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 * nose
 `sudo pip install nose==1.0.0`
 
-* MACE: go to MACE folder containing setup.py file
+* MACE: go to MACE folder containing setup.py file (requires pasting the file distribute-0.6.10.tar.gz in the same folder)
+
 Run `sudo python setup.py install`
