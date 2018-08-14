@@ -12,22 +12,22 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 
 ## 1.2. Required packages
 ### 1.2.1. Linux packages
-* Prerequisites
+* Prerequisites:
 
 `sudo apt-get update`
 
 `sudo apt-get -y upgrade`
 
-* samtools
+* samtools:
 `sudo apt-get install samtools`
 
-* bowtie
+* bowtie:
 `sudo apt-get install bowtie`
 
-* libgsl
+* libgsl:
 `sudo apt-get install libgsl-dev`
 
-* zlibig
+* zlibig:
 `sudo apt-get install zlib1g-dev`
 
 * wigtobigwig: down load from [here](http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/).
@@ -86,13 +86,13 @@ Install python:
 * pandas:
 `sudo pip install pandas`
 
-* setuptools
+* setuptools:
 `sudo pip install setuptools==0.6rc11`
 
-* cython
+* cython:
 `sudo pip install cython==0.12`
 
-* nose
+* nose:
 `sudo pip install nose==1.0.0`
 
 * MACE: go to MACE folder containing setup.py file (requires pasting the file distribute-0.6.10.tar.gz in the same folder)
