@@ -1,7 +1,41 @@
-#ChiP-exo-guideline
+# ChiP-exo-guideline
+***
+
 ## 1. The requirement for running ChiP-exo analysis
 ## 1.1. Linux operation system on Windows
 * Install Oracle VM VirtualBox (Version 5.2.12 r122591).
-* Make a image: Linux Ubuntu(64x) version
-Note: memory size 2048 MB, choose "Create a virtual hard disc"
+* Make a image: Linux Ubuntu(64x) version.
+Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (VirtualBox Disk Image) --> Allocated size --> 100 GB
+* Download [Ubuntu 16.04.5](https://mirror.umd.edu/ubuntu-iso/16.04/).
+* Go to system to choose the RAM (2048 MB), processor (2), etc.
+* Go to storage --> IDL --> add ubuntu .iso image --> start Ubuntu installation
 
+## 1.2. Required packages
+### 1.2.1. Linux packages
+* samtools
+`sudo apt-get install samtools`
+
+* bowtie
+`sudo apt-get install bowtie`
+
+### 1.2.2. Python and python packages
+* Python:
+
+`sudo apt-get intall python-pip python-dev build-essential`
+
+`sudo pip install --upgrade pip`
+
+* numpy:
+`sudo pip install numpy`
+
+* pandas:
+`sudo pip install pandas`
+
+* setuptools
+`sudo pip install setuptools==rc11`
+
+* cython
+`sudo pip install cython==0.12`
+
+* nose
+`sudo pip install nose==1.0.0`
