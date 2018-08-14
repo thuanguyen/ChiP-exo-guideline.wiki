@@ -1,4 +1,4 @@
-# ChiP-exo-guideline
+# Guideline for required installations
 ***
 
 ## 1. The requirement for running ChiP-exo analysis
