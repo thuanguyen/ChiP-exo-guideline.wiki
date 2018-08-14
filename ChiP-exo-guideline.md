@@ -24,6 +24,9 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 * zlibig
 `sudo apt-get install zlibig-dev`
 
+* wigtobigwig (should specify the path to store files):
+`rsync -aP rsync://hgdownload.soe.ucsc.edu/genome/admin/exe/linux.x86_64/home/thuanguyen/Labnotes/20180814_E. coli W yieP/20180814_ChiP-exo/`
+
 ### 1.2.2. Python and python packages
 * Python:
 
@@ -49,3 +52,6 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 * MACE: go to MACE folder containing setup.py file (requires pasting the file distribute-0.6.10.tar.gz in the same folder)
 
 Run `sudo python setup.py install`
+
+* pysam:
+`sudo pip install pysam==0.14.1`
