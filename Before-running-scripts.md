@@ -103,7 +103,7 @@ Run `sudo python setup.py install`
 `sudo pip install pysam==0.14.1`
 
 * scipy:
-`sudo pip install scipy==1.1.0`
+`sudo pip install scipy==1.0.0`
 
 * java:
 `sudo apt install default-jre`
