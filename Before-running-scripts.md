@@ -104,3 +104,6 @@ Run `sudo python setup.py install`
 
 * scipy:
 `sudo pip install scipy==1.1.0`
+
+* java
+`sudo apt install default-jre`
