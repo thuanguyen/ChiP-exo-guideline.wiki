@@ -19,16 +19,16 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 `sudo apt-get -y upgrade`
 
 * samtools:
-`sudo apt-get install samtools`
+`sudo apt-get install samtools=0.1.19-1ubuntu1`
 
 * bowtie:
-`sudo apt-get install bowtie`
+`sudo apt-get install bowtie=1.1.2-3`
 
 * libgsl:
-`sudo apt-get install libgsl-dev`
+`sudo apt-get install libgsl-dev=2.1+dfsg-2`
 
-* zlibig:
-`sudo apt-get install zlib1g-dev`
+* zlib1g:
+`sudo apt-get install zlib1g-dev=1:1.2.8.dfsg-2ubuntu4.1`
 
 * wigtobigwig: down load from [here](http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/).
 
@@ -81,10 +81,10 @@ Install python:
 `sudo pip install --upgrade pip`
 
 * numpy:
-`sudo pip install numpy`
+`sudo pip install numpy==1.15.0`
 
 * pandas:
-`sudo pip install pandas`
+`sudo pip install pandas==0.23.4`
 
 * setuptools:
 `sudo pip install setuptools==0.6rc11`
@@ -95,7 +95,7 @@ Install python:
 * nose:
 `sudo pip install nose==1.0.0`
 
-* MACE: go to MACE folder containing setup.py file (requires pasting the file distribute-0.6.10.tar.gz in the same folder)
+* MACE==1.0: go to MACE folder containing setup.py file (requires pasting the file distribute-0.6.10.tar.gz in the same folder)
 
 Run `sudo python setup.py install`
 
@@ -103,4 +103,4 @@ Run `sudo python setup.py install`
 `sudo pip install pysam==0.14.1`
 
 * scipy:
-`sudo pip install scipy`
+`sudo pip install scipy==1.1.0`
