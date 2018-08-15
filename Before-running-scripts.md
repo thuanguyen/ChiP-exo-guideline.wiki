@@ -35,7 +35,7 @@ Procedure: memory size 2048 MB --> "Create a virtual hard disc" --> VDI (Virtual
 or can run `rsync -aP rsync://hgdownload.soe.ucsc.edu/genome/admin/exe/linux.x86_64/wigToBigWig ./`
 
 ### 1.2.2. Python and python packages
-* Python:
+* Python (may not be necessary in this case):
 
 Prerequisites (follow this [guideline](https://tecadmin.net/install-python-2-7-on-ubuntu-and-linuxmint/)):
 
