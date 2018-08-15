@@ -81,7 +81,7 @@ Install python:
 `sudo pip install --upgrade pip`
 
 * numpy:
-`sudo pip install numpy==1.15.0`
+`sudo pip install numpy==1.14.3`
 
 * pandas:
 `sudo pip install pandas==0.23.4`
